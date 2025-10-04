@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "AquaPure",
+    "model": "Classic 750",
+    "capacityMl": 750,
+    "material": "Stainless Steel",
+    "color": "Matte Black",
+    "isInsulated": true,
+    "priceUSD": 24.99,
+    "inStock": true,
+    "createdAt": "2025-10-03"
+  },
+  {
+    "id": 2,
+    "brand": "HydroLeaf",
+    "model": "Tritan Sport 500",
+    "capacityMl": 500,
+    "material": "Tritan (BPA-free)",
+    "color": "Forest Green",
+    "isInsulated": false,
+    "priceUSD": 12.5,
+    "inStock": true,
+    "createdAt": "2025-09-15"
+  },
+  {
+    "id": 3,
+    "brand": "GlacierWave",
+    "model": "ThermoPro 1000",
+    "capacityMl": 1000,
+    "material": "Double-wall Stainless Steel",
+    "color": "Ocean Blue",
+    "isInsulated": true,
+    "priceUSD": 34.0,
+    "inStock": false,
+    "createdAt": "2025-08-22"
+  },
+  {
+    "id": 4,
+    "brand": "EcoSip",
+    "model": "Glass+Silicone 600",
+    "capacityMl": 600,
+    "material": "Borosilicate Glass with Silicone Sleeve",
+    "color": "Clear / Coral Sleeve",
+    "isInsulated": false,
+    "priceUSD": 18.75,
+    "inStock": true,
+    "createdAt": "2025-10-01"
+  },
+  {
+    "id": 5,
+    "brand": "TrailMate",
+    "model": "CamelPack-Style 1500",
+    "capacityMl": 1500,
+    "material": "Rugged Plastic (BPA-free)",
+    "color": "Camo",
+    "isInsulated": false,
+    "priceUSD": 29.95,
+    "inStock": true,
+    "createdAt": "2025-07-30"
+  }
+]
